@@ -18,3 +18,6 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jetbrains-mono@1.0.6/css/jetbrains-mono.min.css">
 <%- css('css/style') %>
+<% if (theme.webmcp && theme.webmcp.enable) { %>
+<script src="<%- url_for('js/webmcp.js') %>" data-index="<%- url_for(theme.webmcp.path || 'webmcp.json') %>" defer></script>
+<% } %>

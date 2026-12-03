@@ -20,3 +20,10 @@ copyright: All Rights Reserved.
 
 # Shown under every post (HTML allowed). Remove to hide.
 license: 'This work is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.'
+
+# WebMCP: lets AI agents in the browser read this site through tools
+# (site info, post list/search, full page text, builds). Read-only.
+# Builds a JSON index at `path`. https://developer.chrome.com/docs/ai/webmcp
+webmcp:
+  enable: true
+  path: webmcp.json
