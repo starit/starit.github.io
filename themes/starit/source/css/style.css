@@ -84,6 +84,16 @@ body {
 
 a { color: var(--accent); text-decoration: none; }
 
+/* Every text link shows an underline on hover (mouse only, so taps don't leave
+   one behind). Links in prose are always underlined; see .prose a. */
+@media (hover: hover) {
+  a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+  }
+}
+
 .muted { color: var(--muted); }
 
 .site {
@@ -114,8 +124,8 @@ a { color: var(--accent); text-decoration: none; }
 
 .nav { display: flex; justify-content: center; gap: 1rem; font-size: 1.05rem; }
 .nav a { padding: 0.35rem 0.5rem; color: var(--muted); transition: color 0.15s; }
-.nav a::before { content: "["; margin-right: 0.3rem; color: var(--ring); }
-.nav a::after { content: "]"; margin-left: 0.3rem; color: var(--ring); }
+.nav a::before { content: "["; display: inline-block; margin-right: 0.3rem; color: var(--ring); }
+.nav a::after { content: "]"; display: inline-block; margin-left: 0.3rem; color: var(--ring); }
 .nav a:hover { color: var(--ink); }
 .nav a[aria-current="page"] { color: var(--ink); }
 .nav a[aria-current="page"]::before,
@@ -241,7 +251,6 @@ a { color: var(--accent); text-decoration: none; }
 
 .log-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin-top: 0.75rem; font-size: 0.8rem; }
 .more { color: var(--accent); }
-.more:hover { text-decoration: underline; text-underline-offset: 0.25em; }
 
 /* Meta and tags */
 
