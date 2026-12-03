@@ -1,0 +1,32 @@
+<% var builds = (site.data && site.data.builds) || []; %>
+<article class="article">
+  <header class="article-header">
+    <div class="meta"><span><%= builds.length %> <%= builds.length === 1 ? 'build' : 'builds' %></span></div>
+    <h1 class="article-title"><%= page.title %></h1>
+  </header>
+  <% if (page.content && page.content.trim()) { %>
+  <div class="prose section-intro"><%- page.content %></div>
+  <% } %>
+  <% if (!builds.length) { %>
+  <p class="muted">Nothing here yet.</p>
+  <% } %>
+  <ul class="builds">
+    <% builds.forEach(function (b) { %>
+    <li class="build">
+      <div class="build-head">
+        <h2 class="build-name">
+          <% if (b.url) { %><a href="<%- b.url %>"><%= b.name %></a><% } else { %><%= b.name %><% } %>
+        </h2>
+        <% if (b.status) { %><span class="build-status build-status-<%= b.status %>"><%= b.status %></span><% } %>
+      </div>
+      <% if (b.description) { %><p class="build-desc"><%= b.description %></p><% } %>
+      <div class="build-foot">
+        <% if (b.date) { %><span><%= typeof b.date === 'object' ? date(b.date, 'YYYY-MM-DD') : b.date %></span><% } %>
+        <% if (b.tools && b.tools.length) { %><span><%= b.tools.join(' · ') %></span><% } %>
+        <% if (b.url) { %><a href="<%- b.url %>">site &nearr;</a><% } %>
+        <% if (b.repo) { %><a href="<%- b.repo %>">code &nearr;</a><% } %>
+      </div>
+    </li>
+    <% }); %>
+  </ul>
+</article>

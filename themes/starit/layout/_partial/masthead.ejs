@@ -19,7 +19,7 @@
     <% if (theme.avatar) { %>
     <img class="planet" src="<%- url_for(theme.avatar) %>" alt="" width="30" height="30">
     <% } %>
-    <span><%= (config.author || config.title).toLowerCase() %></span>
+    <span><%= config.author || config.title %></span>
   </a>
   <%- partial('_partial/nav') %>
 </header>

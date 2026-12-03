@@ -7,6 +7,7 @@
       <h3 class="log-title"><a href="<%- url_for(post.path) %>"><%= post.title || 'Untitled' %></a></h3>
       <div class="prose log-excerpt"><%- post.excerpt || post.content %></div>
       <div class="log-foot">
+        <% if (post.ai_assisted) { %><span class="ai-badge">written with AI</span><% } %>
         <%- partial('_partial/tags', { item: post }) %>
         <% if (post.excerpt && post.more && post.more.trim()) { %>
         <a class="more" href="<%- url_for(post.path) %>">read more &rarr;</a>

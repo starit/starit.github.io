@@ -6,7 +6,15 @@ avatar: /images/avatar.jpg
 # Top navigation: label -> path
 menu:
   Home: /
-  About: /about
+  Builds: /builds/
+  Notes: /notes/
+  About: /about/
+
+# The /notes/ page lists posts in this category. Posts with
+# `ai_assisted: true` get a "written with AI" label and this note on top.
+notes:
+  category: notes
+  disclosure: The ideas and opinions here are mine; I wrote this together with AI.
 
 copyright: All Rights Reserved.
 

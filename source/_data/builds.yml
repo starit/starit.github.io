@@ -1,0 +1,17 @@
+# Products for the /builds/ page, newest first.
+#
+# - name: Product name                 # required
+#   description: One line on what it does
+#   url: https://example.com           # live site (optional)
+#   repo: https://github.com/you/repo  # source code (optional)
+#   tools: [Claude Code, Next.js]      # how it was built (optional)
+#   status: live                       # live | wip | archived
+#   date: 2026-12                      # when it shipped (optional)
+
+- name: starit theme
+  description: The Hexo theme of this blog, rebuilt from scratch.
+  url: https://starit.me
+  repo: https://github.com/starit/starit.github.io
+  tools: [Claude Code, Hexo]
+  status: wip
+  date: 2026-12

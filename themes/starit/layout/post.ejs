@@ -3,6 +3,9 @@
     <%- partial('_partial/meta', { item: page }) %>
     <h1 class="article-title"><%= page.title || 'Untitled' %></h1>
   </header>
+  <% if (page.ai_assisted && theme.notes && theme.notes.disclosure) { %>
+  <p class="ai-note"><%- theme.notes.disclosure %></p>
+  <% } %>
   <div class="prose"><%- page.content %></div>
   <div class="qed" aria-hidden="true">&#8718;</div>
   <% if (theme.license) { %>
