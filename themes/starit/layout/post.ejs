@@ -1,0 +1,17 @@
+<article class="article">
+  <header class="article-header">
+    <%- partial('_partial/meta', { item: page }) %>
+    <h1 class="article-title"><%= page.title || 'Untitled' %></h1>
+  </header>
+  <div class="prose"><%- page.content %></div>
+  <div class="qed" aria-hidden="true">&#8718;</div>
+  <% if (theme.license) { %>
+  <p class="license"><%- theme.license %></p>
+  <% } %>
+  <% if (page.prev || page.next) { %>
+  <nav class="article-nav" aria-label="More posts">
+    <% if (page.prev) { %><a href="<%- url_for(page.prev.path) %>" rel="prev"><small>&larr; newer</small><%= page.prev.title %></a><% } else { %><span></span><% } %>
+    <% if (page.next) { %><a class="article-nav-next" href="<%- url_for(page.next.path) %>" rel="next"><small>older &rarr;</small><%= page.next.title %></a><% } %>
+  </nav>
+  <% } %>
+</article>

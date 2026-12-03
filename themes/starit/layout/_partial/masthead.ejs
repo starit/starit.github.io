@@ -1,0 +1,26 @@
+<% var hero = is_home() && page.current === 1; %>
+<% if (hero) { %>
+<header class="hero">
+  <a class="orbit" href="<%- url_for('/') %>" aria-label="<%= config.author || config.title %>">
+    <% if (theme.avatar) { %>
+    <img class="planet" src="<%- url_for(theme.avatar) %>" alt="" width="112" height="112">
+    <% } %>
+    <span class="orbit-track" aria-hidden="true"><span class="orbit-star"></span></span>
+  </a>
+  <h1 class="hero-name"><%= config.author || config.title %></h1>
+  <% if (config.subtitle) { %>
+  <p class="hero-tagline"><%= config.subtitle %></p>
+  <% } %>
+  <%- partial('_partial/nav') %>
+</header>
+<% } else { %>
+<header class="bar">
+  <a class="bar-brand" href="<%- url_for('/') %>">
+    <% if (theme.avatar) { %>
+    <img class="planet" src="<%- url_for(theme.avatar) %>" alt="" width="30" height="30">
+    <% } %>
+    <span><%= (config.author || config.title).toLowerCase() %></span>
+  </a>
+  <%- partial('_partial/nav') %>
+</header>
+<% } %>

@@ -1,0 +1,35 @@
+<%
+  // Also used for tag and category pages (Hexo falls back to this layout).
+  var heading = 'archives';
+  if (is_tag()) heading = '#' + page.tag;
+  else if (is_category()) heading = page.category;
+
+  var years = [];
+  page.posts.each(function (post) {
+    var year = date(post.date, 'YYYY');
+    var group = years[years.length - 1];
+    if (!group || group.year !== year) years.push(group = { year: year, posts: [] });
+    group.posts.push(post);
+  });
+%>
+<section class="archive">
+  <header class="article-header">
+    <div class="meta"><span><%= page.posts.length %> <%= page.posts.length === 1 ? 'post' : 'posts' %></span></div>
+    <h1 class="article-title"><%= heading %></h1>
+  </header>
+  <% if (!years.length) { %>
+  <p class="muted">Nothing here yet.</p>
+  <% } %>
+  <% years.forEach(function (group) { %>
+  <h2 class="archive-year"><%= group.year %></h2>
+  <ol class="timeline">
+    <% group.posts.forEach(function (post) { %>
+    <li>
+      <time datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'MM-DD') %></time>
+      <a href="<%- url_for(post.path) %>"><%= post.title || 'Untitled' %></a>
+    </li>
+    <% }); %>
+  </ol>
+  <% }); %>
+</section>
+<%- partial('_partial/pager') %>

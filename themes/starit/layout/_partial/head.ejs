@@ -1,0 +1,20 @@
+<%
+  var heading = page.title;
+  if (!heading) {
+    if (is_tag()) heading = '#' + page.tag;
+    else if (is_category()) heading = page.category;
+    else if (is_archive()) heading = 'Archives';
+  }
+  var docTitle = heading ? heading + ' · ' + config.title : config.title;
+%>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title><%= docTitle %></title>
+<%- open_graph({ title: docTitle }) %>
+<% if (theme.favicon) { %>
+<link rel="icon" href="<%- url_for(theme.favicon) %>">
+<% } %>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jetbrains-mono@1.0.6/css/jetbrains-mono.min.css">
+<%- css('css/style') %>

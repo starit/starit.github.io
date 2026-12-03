@@ -1,0 +1,7 @@
+<% if (item.tags && item.tags.length) { %>
+<span class="tags">
+  <% item.tags.each(function (tag) { %>
+  <a class="tag" href="<%- url_for(tag.path) %>">#<%= tag.name %></a>
+  <% }); %>
+</span>
+<% } %>

@@ -1,0 +1,9 @@
+<% if (theme.menu) { %>
+<nav class="nav" aria-label="Main">
+  <% Object.keys(theme.menu).forEach(function (label) {
+       var href = theme.menu[label];
+       var current = is_current(href, href === '/'); %>
+  <a href="<%- url_for(href) %>"<% if (current) { %> aria-current="page"<% } %>><%= label %></a>
+  <% }); %>
+</nav>
+<% } %>

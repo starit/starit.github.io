@@ -1,0 +1,14 @@
+# Options for the "starit" theme (themes/starit)
+
+favicon: /images/favicon.ico
+avatar: /images/avatar.jpg
+
+# Top navigation: label -> path
+menu:
+  Home: /
+  About: /about
+
+copyright: All Rights Reserved.
+
+# Shown under every post (HTML allowed). Remove to hide.
+license: 'This work is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.'

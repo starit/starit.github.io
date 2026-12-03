@@ -1,0 +1,19 @@
+<section class="log">
+  <h2 class="section-label"><span>posts</span></h2>
+  <% page.posts.each(function (post) { %>
+  <article class="log-entry">
+    <time class="log-date" datetime="<%= date_xml(post.date) %>"><%= date(post.date) %></time>
+    <div class="log-main">
+      <h3 class="log-title"><a href="<%- url_for(post.path) %>"><%= post.title || 'Untitled' %></a></h3>
+      <div class="prose log-excerpt"><%- post.excerpt || post.content %></div>
+      <div class="log-foot">
+        <%- partial('_partial/tags', { item: post }) %>
+        <% if (post.excerpt && post.more && post.more.trim()) { %>
+        <a class="more" href="<%- url_for(post.path) %>">read more &rarr;</a>
+        <% } %>
+      </div>
+    </div>
+  </article>
+  <% }); %>
+</section>
+<%- partial('_partial/pager') %>

@@ -1,0 +1,7 @@
+<% if (page.total > 1) { %>
+<nav class="pager" aria-label="Pages">
+  <% if (page.prev) { %><a href="<%- url_for(page.prev_link) %>" rel="prev">&larr; Newer</a><% } else { %><span></span><% } %>
+  <span class="pager-count"><%= page.current %> / <%= page.total %></span>
+  <% if (page.next) { %><a href="<%- url_for(page.next_link) %>" rel="next">Older &rarr;</a><% } else { %><span></span><% } %>
+</nav>
+<% } %>
