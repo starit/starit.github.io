@@ -2,37 +2,13 @@
   // Lists every post in the category named by theme.notes.category (default "notes").
   var categoryName = (theme.notes && theme.notes.category) || 'notes';
   var category = site.categories.findOne({ name: categoryName });
-  var posts = category ? category.posts.sort('date', -1) : null;
-
-  var years = [];
-  if (posts) posts.each(function (post) {
-    var year = date(post.date, 'YYYY');
-    var group = years[years.length - 1];
-    if (!group || group.year !== year) years.push(group = { year: year, posts: [] });
-    group.posts.push(post);
-  });
-  var count = posts ? posts.length : 0;
 %>
 <section class="archive">
   <header class="article-header">
-    <div class="meta"><span><%= count %> <%= count === 1 ? 'note' : 'notes' %></span></div>
     <h1 class="article-title"><%= page.title %></h1>
   </header>
   <% if (page.content && page.content.trim()) { %>
   <div class="prose section-intro"><%- page.content %></div>
   <% } %>
-  <% if (!years.length) { %>
-  <p class="muted">Nothing here yet.</p>
-  <% } %>
-  <% years.forEach(function (group) { %>
-  <h2 class="archive-year"><%= group.year %></h2>
-  <ol class="timeline">
-    <% group.posts.forEach(function (post) { %>
-    <li>
-      <time datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'MM-DD') %></time>
-      <a href="<%- url_for(post.path) %>"><%= post.title || 'Untitled' %></a>
-    </li>
-    <% }); %>
-  </ol>
-  <% }); %>
+  <%- partial('_partial/timeline', { posts: category ? category.posts.sort('date', -1) : null }) %>
 </section>

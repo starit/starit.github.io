@@ -10,16 +10,12 @@ menu:
   Notes: /notes/
   About: /about/
 
-# The /notes/ page lists posts in this category. Posts with
-# `ai_assisted: true` get a "written with AI" label and this note on top.
+# The /notes/ page lists posts in this category.
 notes:
   category: notes
-  disclosure: The ideas and opinions here are mine; I wrote this together with AI.
 
-copyright: All Rights Reserved.
-
-# Shown under every post (HTML allowed). Remove to hide.
-license: 'This work is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.'
+# Shown in the footer after the copyright (HTML allowed). Remove to hide.
+license: '<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>'
 
 # WebMCP: lets AI agents in the browser read this site through tools
 # (site info, post list/search, full page text, builds). Read-only.

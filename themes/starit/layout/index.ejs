@@ -1,16 +1,15 @@
-<section class="log">
-  <h2 class="section-label"><span>posts</span></h2>
+<section class="log" aria-label="Posts">
   <% page.posts.each(function (post) { %>
   <article class="log-entry">
     <time class="log-date" datetime="<%= date_xml(post.date) %>"><%= date(post.date) %></time>
     <div class="log-main">
-      <h3 class="log-title"><a href="<%- url_for(post.path) %>"><%= post.title || 'Untitled' %></a></h3>
+      <h2 class="log-title"><a href="<%- url_for(post.path) %>"><%= post.title || 'Untitled' %></a></h2>
       <div class="prose log-excerpt"><%- post.excerpt || post.content %></div>
       <div class="log-foot">
         <% if (post.ai_assisted) { %><span class="ai-badge">written with AI</span><% } %>
         <%- partial('_partial/tags', { item: post }) %>
         <% if (post.excerpt && post.more && post.more.trim()) { %>
-        <a class="more" href="<%- url_for(post.path) %>">read more &rarr;</a>
+        <a href="<%- url_for(post.path) %>">read more &rarr;</a>
         <% } %>
       </div>
     </div>

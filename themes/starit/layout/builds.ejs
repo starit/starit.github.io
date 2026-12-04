@@ -1,7 +1,6 @@
 <% var builds = (site.data && site.data.builds) || []; %>
 <article class="article">
   <header class="article-header">
-    <div class="meta"><span><%= builds.length %> <%= builds.length === 1 ? 'build' : 'builds' %></span></div>
     <h1 class="article-title"><%= page.title %></h1>
   </header>
   <% if (page.content && page.content.trim()) { %>
@@ -23,7 +22,6 @@
       <div class="build-foot">
         <% if (b.date) { %><span><%= typeof b.date === 'object' ? date(b.date, 'YYYY-MM-DD') : b.date %></span><% } %>
         <% if (b.tools && b.tools.length) { %><span><%= b.tools.join(' · ') %></span><% } %>
-        <% if (b.url) { %><a href="<%- b.url %>">site &nearr;</a><% } %>
         <% if (b.repo) { %><a href="<%- b.repo %>">code &nearr;</a><% } %>
       </div>
     </li>

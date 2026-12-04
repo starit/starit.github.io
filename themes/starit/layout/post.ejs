@@ -3,18 +3,12 @@
     <%- partial('_partial/meta', { item: page }) %>
     <h1 class="article-title"><%= page.title || 'Untitled' %></h1>
   </header>
-  <% if (page.ai_assisted && theme.notes && theme.notes.disclosure) { %>
-  <p class="ai-note"><%- theme.notes.disclosure %></p>
-  <% } %>
   <div class="prose"><%- page.content %></div>
   <div class="qed" aria-hidden="true">&#8718;</div>
-  <% if (theme.license) { %>
-  <p class="license"><%- theme.license %></p>
-  <% } %>
   <% if (page.prev || page.next) { %>
-  <nav class="article-nav" aria-label="More posts">
-    <% if (page.prev) { %><a href="<%- url_for(page.prev.path) %>" rel="prev"><small>&larr; newer</small><%= page.prev.title %></a><% } else { %><span></span><% } %>
-    <% if (page.next) { %><a class="article-nav-next" href="<%- url_for(page.next.path) %>" rel="next"><small>older &rarr;</small><%= page.next.title %></a><% } %>
+  <nav class="pager" aria-label="More posts">
+    <% if (page.prev) { %><a href="<%- url_for(page.prev.path) %>" rel="prev">&larr; <%= page.prev.title %></a><% } else { %><span></span><% } %>
+    <% if (page.next) { %><a href="<%- url_for(page.next.path) %>" rel="next"><%= page.next.title %> &rarr;</a><% } %>
   </nav>
   <% } %>
 </article>

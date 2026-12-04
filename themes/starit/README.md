@@ -2,24 +2,25 @@
 
 The Hexo theme for [starit.me](https://starit.me).
 
-- Clean and quiet: home hero with an orbiting planet (the only animation, off for reduced motion), § headings, ∎ at the end of posts, archive timeline
+- Clean and quiet. Gold marks only three things: the orbiting star on the home
+  page (the only animation, off for reduced motion), § before headings and ∎ at
+  the end of posts. Otherwise it marks the current page and keyboard focus.
 - Light and dark follow the system setting
-- JetBrains Mono throughout (loaded from jsDelivr), no scripts
+- JetBrains Mono throughout (loaded from jsDelivr). The only script is the optional WebMCP client
 - Tag and category pages reuse the archive layout
 
 ## Options
 
 Set in `_config.starit.yml` at the site root:
 
-| Key                | Purpose                                              |
-| ------------------ | ---------------------------------------------------- |
-| `favicon`          | Path to the favicon                                  |
-| `avatar`           | Image shown next to the site name                    |
-| `menu`             | Navigation links, `Label: /path`                     |
-| `copyright`        | Text after the year in the footer                    |
-| `license`          | Note under each post (HTML), optional                |
-| `notes.category`   | Category listed on the notes page (default `notes`)  |
-| `notes.disclosure` | Note shown on top of posts with `ai_assisted: true`  |
+| Key              | Purpose                                              |
+| ---------------- | ---------------------------------------------------- |
+| `favicon`        | Path to the favicon                                  |
+| `avatar`         | Image shown next to the site name                    |
+| `menu`           | Navigation links, `Label: /path`                     |
+| `license`        | Shown in the footer after the copyright (HTML), optional |
+| `notes.category` | Category listed on the notes page (default `notes`)  |
+| `webmcp`         | See [WebMCP](#webmcp)                                |
 
 The masthead shows `author` and `subtitle` from `_config.yml`.
 
