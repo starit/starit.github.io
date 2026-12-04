@@ -3,49 +3,45 @@ title: About Starit
 date: 2023-08-12 13:59:18
 ---
 
+I'm Jamie C. (Starit). I've been building on Bitcoin and Ethereum since 2013: a core developer on BTCChina's spot exchange, then founder of BitPortal. UC San Diego (UCSD) alum.
 
-Jamie C. Former BTCChina, BitPortal.
+### What I'm Into
 
-Fullstack developer with tech leader experience.
+* **Technology & Curiosity.**
+  Technology, history, architecture, photography, astronomy, coffee, and road trips. Curious about how things work, how they came to be, and what they might become.
+* **Crypto & DeFi.**
+  From Bitcoin in 2013 to Ethereum and DeFi, both as a user and a builder. [DeBank badges](https://debank.com/profile/0x47f7ea0dd4418aa1cec00786f5c47623ac37ba42/badge).
+* **Building with AI.**
+  Exploring new ways to turn ideas into working systems through human–AI collaboration. See [Builds](/builds/).
 
-### Personal Tech Stack:
+### What I Pursue
 
-* Experienced with `Solidity` and its toolchain(hardhat, foundry, tenderly, etc..) 
+* **The intersection of technology and the humanities.**
+  Exploring how technology shapes human society, and how human values should shape technology.
+* **Bridging zero-to-one innovation and one-to-infinity refinement.**
+  Connecting the creativity of invention with the discipline of engineering, turning novel ideas into enduring systems.
+* **Riding the waves of technological transformation.**
+  From Bitcoin as a decentralized currency, to Ethereum as a platform for smart contracts, and toward a future where the world itself becomes increasingly programmable.
 
-* Experienced with Bitcoin and Ethereum's ecosystem and development.
+### What I Do Best
 
-* Experienced with `Node.js`, `PHP` and some common used frameworks.
+Full-stack engineer with smart contract development experience. Focused on architecting and building end-to-end data flows between smart contracts and applications.
 
-* Early BTC/ETH user and developer starts from 2013.
+* **Smart Contracts & DeFi:** Solidity, EVM, protocol integration, trading systems, cross-chain interoperability.
+* **Bitcoin:** UTXO model, transactions and scripts, wallets, exchange systems.
+* **Data Infrastructure:** Blockchain indexing, oracle integration, real-time market data, data pipelines.
+* **Backend:** TypeScript, Node.js, PostgreSQL, Redis, API design.
+* **Frontend:** React, Next.js, state management, data synchronization, on-chain interactions.
+* **Infrastructure:** AWS, Vercel, distributed systems, networking, observability.
+* **System Architecture:** Security, scalability, reliability, performance, and cost efficiency.
 
-* Early DeFi user, check: [DeBank: starit](https://debank.com/profile/0x47f7ea0dd4418aa1cec00786f5c47623ac37ba42/badge)
+Security by design, not as an afterthought.
 
+### Elsewhere
 
-### Personal Works:
-
-* [[AttestCaster]](https://github.com/AttestCaster/): AttestCaster is a simple solution for issuing and managing attestations with `sign protocol` in the form of a client application for Farcaster, the leading decentralised social network protocol in the world.
-  Role: team leader and core developer
-
-* [[Uniswap V4 Subsgraph - Unikits]](https://github.com/UniKits-Dev/uniswap-v4-subgraph): The first community version of Uniswap V4 subgraph. 
-  Received the "Best New Subgraph or Substream” grand on ETHGlobal NY 2023 hackathon.
-  Role: Team leader, idea provider and technical support
-
-* [[Shorum Contract]](https://github.com/starit/shorum-contracts): An `Lens Protocol` fork and extension of NFT marketplace. It is for the demo usage in ETH Shanghai Hackathon 2022. A `create2` based factory contract is created in this project. Subgraph and front-end are also developed. This project has never been launched on mainnet.
-  Role: Contract and subgraph development
-
-* [[BitPortal Crypto Wallet]](https://github.com/BitPortal/bitportal-client): An open source mobile client for crypto wallet that supports BTC, ETH, EOS and ChaiX(Substrate). Built with React Native.
-  Role: Project Owner and Founder
-
-* [[Loot Tools]](https://github.com/starit/loot-tools): A Project to help loot owner claims their AdventureGold governance token airdrop.
-  Role: Independet development
-
-* etc..
-
-### Follow Me:
-
-* [Github](https://github.com/starit)
+* [GitHub](https://github.com/starit)
 * [X](https://twitter.com/starit1992)
 * [DeBank](https://debank.com/profile/0x47f7ea0dd4418aa1cec00786f5c47623ac37ba42)
 * [Lens](https://lenster.xyz/u/starit)
-* [Farcast](https://warpcast.com/starit)
+* [Farcaster](https://warpcast.com/starit)
 * [Mirror](https://mirror.xyz/0x47F7EA0dd4418AA1cec00786F5C47623aC37bA42)
