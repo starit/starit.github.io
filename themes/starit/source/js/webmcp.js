@@ -97,7 +97,7 @@
       inputSchema: {
         type: 'object',
         properties: {
-          path: { type: 'string', description: 'Path of the page on this site, e.g. "/2023/08/12/hello-world/".' }
+          path: { type: 'string', description: 'Path of the page on this site, e.g. "/hello-world/".' }
         },
         required: ['path']
       },
