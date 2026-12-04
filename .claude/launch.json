@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hexo-server",
+      "runtimeExecutable": "yarn",
+      "runtimeArgs": ["server"],
+      "port": 4000
+    },
+    {
+      "name": "hexo-server-4001",
+      "runtimeExecutable": "yarn",
+      "runtimeArgs": ["server", "-p", "4001"],
+      "port": 4001
+    }
+  ]
+}
