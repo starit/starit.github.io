@@ -15,3 +15,16 @@
   tools: [Claude Code, Hexo]
   status: wip
   date: 2026-12
+
+- name: Uptime Gizmo
+  description: Self-hosted monitoring for humans and AI agents, built on Uptime Kuma, with a REST API, an MCP server and EVM monitoring.
+  url: https://starit.me/uptime-gizmo/
+  repo: https://github.com/starit/uptime-gizmo
+  status: live
+  date: 2026-08
+
+- name: Themed Labs
+  description: A studio that turns recurring content themes into reusable mechanisms; home of Themed.js and Themed Extension.
+  url: https://themed.cc/
+  status: live
+  date: 2026-01
